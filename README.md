@@ -38,6 +38,14 @@
 
 ---
 
+<p>$\huge{\rm{\color{#5ad7b7}Education\ 📚}}$</p>
+
+| 기간 | 내용 |
+| --- | --- |
+| 2026.09 ~ 2027.01 (예정) | 청년취업사관학교 · AI Agent 실무 프로젝트 기반 풀스택 개발자 양성과정 · [학습 기록(TIL)](https://github.com/who307/TIL) |
+
+---
+
 <p>$\huge{\rm{\color{#5ad7b7}Projects\ 📂}}$</p>
 
 - **[컬처맵](https://github.com/who307/culture-map)** · Next.js로 공공 API 5종을 통합한 문화 행사 지도 서비스 (1인)
