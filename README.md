@@ -6,8 +6,6 @@
 - Vanilla JavaScript·Shadow DOM 삽입형 위젯 (이후 롯데온에도 도입)
 - React·Next.js, TanStack Query·Zustand 상태 설계, Spring Boot API 연동
 
-🔗 [Portfolio](https://who307-portfolio.vercel.app/) · [TIL](https://github.com/who307/TIL)
-
 ---
 
 <p>$\huge{\rm{\color{#5ad7b7}Tech\ Stack\ 🚀}}$</p>
