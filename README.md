@@ -1,6 +1,6 @@
 <p>$\huge{\rm{\color{#5ad7b7}Hi\ there\ 👋}}$</p>
 
-커머스 플랫폼에서 5년간 화면 200여 개를 만들고 운영해 온 웹 퍼블리셔이자, React·Next.js로 역할을 넓히고 있는 프론트엔드 개발자 **문건후**입니다.
+커머스·해외직구·풀필먼트 플랫폼에서 5년간 화면 200여 개를 만들고 운영해 온 **문건후**입니다.
 
 - 웹 표준·반응형·크로스브라우징 마크업, 공통 UI 모듈화
 - Vanilla JavaScript·Shadow DOM 삽입형 위젯 (이후 롯데온에도 도입)
@@ -13,7 +13,6 @@
 ![badge](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![badge](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![badge](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=white)
-![badge](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![badge](https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white)
 ![badge](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![badge](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -31,7 +30,7 @@
 | 기간 | 내용 |
 | --- | --- |
 | 2023.08 ~ 2026.03 | 해외직구·풀필먼트 플랫폼 · 리뉴얼 1차 80여 개·2차 30여 개 화면, 역직구 위젯, 관리자 20여 개 화면 |
-| 2021.03 ~ 2023.07 | 쇼핑몰 솔루션 사업부 · 국내·일본·중국·영문 쇼핑몰 구축 및 유지보수 |
+| 2021.03 ~ 2023.07 | 쇼핑몰 솔루션 사업부 · 고객사 쇼핑몰 구축 및 유지보수, 솔루션 커스터마이징 |
 | 2020.10 ~ 2020.12 | 산학협력 프로젝트 · 창호 역경매 웹 서비스 프론트엔드 개발 및 배포 |
 
 ---
